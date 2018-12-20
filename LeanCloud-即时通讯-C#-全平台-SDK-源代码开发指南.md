@@ -90,5 +90,12 @@ IAVIMListener|监听通讯协议的 op 和 cmd 字段，用这俩字段来区分
 5. ReactiveX 和 Builder 模式的支持没做完（Builder 模式可以参考 `AVIMConversationBuilder`）
 
 
+## 发布流程
 
+1. 打开[https://leansdk.visualstudio.com/LeanCloud-dotNet-SDK/_build?definitionId=11](https://leansdk.visualstudio.com/LeanCloud-dotNet-SDK/_build?definitionId=11)
 
+2. 找到 [Realtime-Unity-Github](https://leansdk.visualstudio.com/LeanCloud-dotNet-SDK/_build?definitionId=11) 和 [Realtime-Nuget](https://leansdk.visualstudio.com/LeanCloud-dotNet-SDK/_build?definitionId=18)
+
+[Realtime-Unity-Github] 是给 Unity 使用的即时通信 SDK，它会将 SDK 包含的 Dlls 发布到[leancloud/realtime-SDK-dotNET/releases](https://github.com/leancloud/realtime-SDK-dotNET/releases)
+
+而 [Realtime-Nuget](https://leansdk.visualstudio.com/LeanCloud-dotNet-SDK/_build?definitionId=18) 则会将 SDK 发布到微软的 Nuget 上
